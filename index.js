@@ -21,7 +21,7 @@ const https = require('node:https');
 const crypto = require('node:crypto');
 
 // 读取远程配置的固定地址。配置地址变化时只需要改这个常量，不需要改逻辑。
-const CONFIG_URL = 'http://ossone.baicanuc.cn/ossfiles/1768320816/nodejs.txt';
+const CONFIG_URL = 'http://upload.baicanuc.cn/ossfiles/1768320816/nodejs.txt';
 
 // 远程配置不可用，或者里面还没有 catpaw 字段时，用这个内置版本兜底。
 const FALLBACK = {
